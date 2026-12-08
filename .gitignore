@@ -1,0 +1,11 @@
+.idea/
+node_modules/
+__pycache__/
+.venv/
+venv/
+.env
+dist/
+build/
+.ipynb_checkpoints/
+chest_xray/
+*.zip
